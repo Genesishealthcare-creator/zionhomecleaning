@@ -43,7 +43,7 @@ const services = [
     icon: '🪟',
     name: 'Window Cleaning',
     desc: 'Crystal-clear window cleaning for homes and offices using streak-free, eco-safe solutions.',
-    img: 'https://images.unsplash.com/photo-1527515637462-cff94edd0218?w=500&q=85&auto=format&fit=crop',
+    img: 'https://images.unsplash.com/photo-1421940943431-d392fcc1079f?w=500&q=85&auto=format&fit=crop',
   },
   {
     icon: '📦',
