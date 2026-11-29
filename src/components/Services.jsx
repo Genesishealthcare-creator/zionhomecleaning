@@ -1,4 +1,5 @@
 import './Services.css';
+import kitchenImg from '../assets/kitchen cleaning.jpeg';
 
 const services = [
   {
@@ -11,7 +12,7 @@ const services = [
     icon: '🍳',
     name: 'Kitchen Cleaning',
     desc: 'Professional degreasing and sanitization of your kitchen surfaces, appliances and fixtures.',
-    img: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500&q=85&auto=format&fit=crop',
+    img: null, // uses local branded image below
   },
   {
     icon: '🚿',
@@ -71,7 +72,12 @@ export default function Services() {
           {services.map((s, i) => (
             <div className="service-card" key={i}>
               <div className="service-card__img-wrap">
-                <img src={s.img} alt={s.name} className="service-card__img" loading="lazy" />
+                <img
+                  src={s.img === null ? kitchenImg : s.img}
+                  alt={s.name}
+                  className="service-card__img"
+                  loading="lazy"
+                />
                 <span className="service-card__badge">{s.icon}</span>
               </div>
               <div className="service-card__body">
