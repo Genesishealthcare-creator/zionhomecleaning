@@ -11,7 +11,7 @@ const services = [
     icon: '🍳',
     name: 'Kitchen Cleaning',
     desc: 'Professional degreasing and sanitization of your kitchen surfaces, appliances and fixtures.',
-    img: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500&q=85&auto=format&fit=crop',
+    img: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500&q=85&auto=format&fit=crop',
   },
   {
     icon: '🚿',
