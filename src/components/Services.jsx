@@ -1,5 +1,6 @@
 import './Services.css';
 import kitchenImg from '../assets/kitchen cleaning.jpeg';
+import bathroomImg from '../assets/Professional Bathroom Cleaning Service.png';
 
 const services = [
   {
@@ -12,13 +13,13 @@ const services = [
     icon: '🍳',
     name: 'Kitchen Cleaning',
     desc: 'Professional degreasing and sanitization of your kitchen surfaces, appliances and fixtures.',
-    img: null, // uses local branded image below
+    img: null,
   },
   {
     icon: '🚿',
     name: 'Bathroom Cleaning',
     desc: 'Deep scrubbing, tile grout cleaning, and full sanitization for sparkling clean bathrooms.',
-    img: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=500&q=85&auto=format&fit=crop',
+    img: null, // uses local branded bathroom image
   },
   {
     icon: '🛋️',
@@ -73,7 +74,11 @@ export default function Services() {
             <div className="service-card" key={i}>
               <div className="service-card__img-wrap">
                 <img
-                  src={s.img === null ? kitchenImg : s.img}
+                  src={
+                    s.name === 'Kitchen Cleaning' ? kitchenImg :
+                    s.name === 'Bathroom Cleaning' ? bathroomImg :
+                    s.img
+                  }
                   alt={s.name}
                   className="service-card__img"
                   loading="lazy"
