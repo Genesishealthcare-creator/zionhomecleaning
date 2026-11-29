@@ -1,0 +1,269 @@
+/* =============================================
+   SERVICE MODAL
+   ============================================= */
+
+.smodal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(10, 20, 50, 0.72);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  animation: backdropIn 0.25s ease;
+}
+
+@keyframes backdropIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.smodal__box {
+  background: white;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 680px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.3);
+  animation: modalIn 0.3s cubic-bezier(0.34,1.56,0.64,1);
+  scrollbar-width: thin;
+  scrollbar-color: var(--navy) #f1f5f9;
+}
+
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.88) translateY(20px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.smodal__box::-webkit-scrollbar { width: 4px; }
+.smodal__box::-webkit-scrollbar-thumb { background: var(--navy); border-radius: 2px; }
+
+/* Close button */
+.smodal__close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 10;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.9);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--navy);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+  transition: all 0.2s;
+}
+.smodal__close:hover {
+  background: var(--navy);
+  color: white;
+  transform: rotate(90deg);
+}
+
+/* Image */
+.smodal__img-wrap {
+  position: relative;
+  height: 240px;
+  overflow: hidden;
+  border-radius: 20px 20px 0 0;
+}
+.smodal__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.smodal__img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10,26,62,0.6) 0%, transparent 50%);
+  display: flex;
+  align-items: flex-end;
+  padding: 1.25rem;
+}
+.smodal__icon {
+  font-size: 2.5rem;
+  line-height: 1;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+}
+
+/* Content */
+.smodal__content {
+  padding: 1.75rem 2rem 2rem;
+}
+
+/* Header */
+.smodal__tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--green);
+  background: var(--green-light);
+  padding: 0.25rem 0.9rem;
+  border-radius: 100px;
+  margin-bottom: 0.6rem;
+}
+.smodal__title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--navy);
+  margin-bottom: 0.6rem;
+}
+.smodal__desc {
+  font-size: 0.95rem;
+  color: var(--gray-600);
+  line-height: 1.75;
+  margin-bottom: 0;
+}
+
+/* Sections */
+.smodal__section {
+  margin-top: 1.5rem;
+}
+.smodal__section h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--gray-100);
+}
+
+/* Features */
+.smodal__features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+.smodal__features li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--gray-800);
+  font-weight: 500;
+}
+.smodal__features li svg { flex-shrink: 0; }
+
+/* Benefits chips */
+.smodal__benefits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.25rem;
+}
+.smodal__benefit {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--sky-light);
+  color: var(--navy);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.35rem 0.85rem;
+  border-radius: 100px;
+  border: 1px solid rgba(101,182,232,0.3);
+}
+
+/* Meta info */
+.smodal__meta {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+  padding: 1rem 1.25rem;
+  background: var(--gray-100);
+  border-radius: 10px;
+  flex-wrap: wrap;
+}
+.smodal__meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+  color: var(--gray-600);
+}
+.smodal__meta-item strong { color: var(--navy); }
+.smodal__meta-item svg { flex-shrink: 0; color: var(--green); }
+
+/* CTA Buttons */
+.smodal__actions {
+  display: flex;
+  gap: 0.85rem;
+  margin-top: 1.5rem;
+}
+.smodal__btn-wa {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: #25d366;
+  color: white;
+  padding: 0.9rem 1.25rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s;
+  box-shadow: 0 4px 16px rgba(37,211,102,0.35);
+}
+.smodal__btn-wa:hover {
+  background: #20bd5a;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(37,211,102,0.45);
+}
+.smodal__btn-call {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--navy);
+  color: white;
+  padding: 0.9rem 1.25rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s;
+  box-shadow: 0 4px 16px rgba(23,59,114,0.3);
+}
+.smodal__btn-call:hover {
+  background: var(--navy-light);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(23,59,114,0.4);
+}
+
+/* Note */
+.smodal__note {
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--gray-400);
+  margin-top: 0.85rem;
+}
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+@media (max-width: 600px) {
+  .smodal__box { border-radius: 16px; max-height: 95vh; }
+  .smodal__img-wrap { height: 190px; }
+  .smodal__content { padding: 1.25rem 1.25rem 1.5rem; }
+  .smodal__title { font-size: 1.3rem; }
+  .smodal__features { grid-template-columns: 1fr; }
+  .smodal__meta { gap: 0.75rem; }
+  .smodal__actions { flex-direction: column; }
+  .smodal__btn-wa, .smodal__btn-call { flex: none; }
+}

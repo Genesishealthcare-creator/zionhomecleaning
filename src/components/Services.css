@@ -132,3 +132,50 @@
     padding: 3.5rem 0;
   }
 }
+
+/* ---- Hint text ---- */
+.services__hint {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--green);
+  font-weight: 600;
+  margin-top: 0.5rem;
+  letter-spacing: 0.02em;
+}
+
+/* ---- Hover overlay on image ---- */
+.service-card__img-wrap { position: relative; }
+
+.service-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(23, 59, 114, 0.72);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  border-radius: 0;
+}
+.service-card__overlay span {
+  color: white;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  border: 2px solid rgba(255,255,255,0.7);
+  padding: 0.5rem 1.25rem;
+  border-radius: 50px;
+}
+.service-card:hover .service-card__overlay { opacity: 1; }
+
+/* Make whole card clickable */
+.service-card { cursor: pointer; }
+.service-card:hover {
+  border-top-color: var(--navy);
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(23,59,114,0.15);
+}
+.service-card:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 2px;
+}
