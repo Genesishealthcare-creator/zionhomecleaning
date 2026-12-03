@@ -14,6 +14,7 @@ import Contact from './components/Contact';
 import ContactBar from './components/ContactBar';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
+import SEOContent from './components/SEOContent';
 
 function App() {
   return (
@@ -37,6 +38,7 @@ function App() {
         <ContactBar />
       </main>
       <Footer />
+      <SEOContent />
       <ScrollToTop />
     </>
   );
