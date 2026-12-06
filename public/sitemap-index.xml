@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Main pages sitemap -->
+  <sitemap>
+    <loc>https://zionhomecleaning.vercel.app/sitemap.xml</loc>
+    <lastmod>2025-11-29</lastmod>
+  </sitemap>
+
+  <!-- Services keywords sitemap -->
+  <sitemap>
+    <loc>https://zionhomecleaning.vercel.app/sitemap-services.xml</loc>
+    <lastmod>2025-11-29</lastmod>
+  </sitemap>
+
+  <!-- Local Vizag area keywords sitemap -->
+  <sitemap>
+    <loc>https://zionhomecleaning.vercel.app/sitemap-local.xml</loc>
+    <lastmod>2025-11-29</lastmod>
+  </sitemap>
+
+  <!-- FAQ keywords sitemap -->
+  <sitemap>
+    <loc>https://zionhomecleaning.vercel.app/sitemap-faq.xml</loc>
+    <lastmod>2025-11-29</lastmod>
+  </sitemap>
+
+</sitemapindex>

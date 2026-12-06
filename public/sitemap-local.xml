@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  LOCAL AREA KEYWORD SITEMAP
+  Targets every Visakhapatnam neighbourhood + cleaning service combination
+  These hyper-local keywords have less competition = faster ranking
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- ===== MVP COLONY ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-mvp-colony-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=deep-cleaning-mvp-colony-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=cleaning-services-mvp-colony</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- ===== MADHURAWADA ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-madhurawada-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=deep-cleaning-madhurawada-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=cleaning-services-madhurawada</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- ===== RUSHIKONDA ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-rushikonda-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=cleaning-services-rushikonda-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- ===== SEETHAMMADHARA ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-seethammadhara-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=cleaning-services-seethammadhara-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- ===== GAJUWAKA ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-gajuwaka-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=cleaning-services-gajuwaka-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- ===== DWARAKA NAGAR ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-dwaraka-nagar-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=cleaning-services-dwaraka-nagar-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== YENDADA ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-yendada-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=cleaning-services-yendada-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== KOMMADI ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-kommadi-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=cleaning-services-kommadi-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== BHEEMUNIPATNAM ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-bheemunipatnam-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== PENDURTHI ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-pendurthi-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== GOPALAPATNAM ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-gopalapatnam-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== MARRIPALEM ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-marripalem-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== SIRIPURAM ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-siripuram-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== JAGADAMBA ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-jagadamba-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== STEEL PLANT AREA ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-steel-plant-area-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== AKKAYYAPALEM ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-akkayyapalem-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== MURALI NAGAR ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-murali-nagar-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== DABA GARDENS ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-daba-gardens-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== SURYABAGH ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-suryabagh-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== NAD JUNCTION ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-nad-junction-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== WALTAIR ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-waltair-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== ARILOVA ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=home-cleaning-arilova-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== CROSS-AREA + SERVICE COMBINATIONS (High value) ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=kitchen-cleaning-mvp-colony-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=bathroom-cleaning-madhurawada-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=sofa-cleaning-rushikonda-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=office-cleaning-gajuwaka-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?area=deep-cleaning-seethammadhara-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>

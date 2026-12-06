@@ -1,10 +1,15 @@
 User-agent: *
 Allow: /
 
-# Sitemap location
-Sitemap: https://zionhomecleaning.vercel.app/sitemap.xml
+# Primary sitemap index — submit THIS to Google Search Console
+Sitemap: https://zionhomecleaning.vercel.app/sitemap-index.xml
 
-# Block irrelevant paths
+# Individual sitemaps
+Sitemap: https://zionhomecleaning.vercel.app/sitemap.xml
+Sitemap: https://zionhomecleaning.vercel.app/sitemap-services.xml
+Sitemap: https://zionhomecleaning.vercel.app/sitemap-local.xml
+Sitemap: https://zionhomecleaning.vercel.app/sitemap-faq.xml
+
+# Disallow irrelevant paths
 Disallow: /dist/
 Disallow: /node_modules/
-Disallow: /*.json$

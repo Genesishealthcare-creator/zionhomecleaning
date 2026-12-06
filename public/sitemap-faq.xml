@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  FAQ / QUESTION KEYWORD SITEMAP
+  Targets "question-based" searches — people asking Google questions about
+  home cleaning in Visakhapatnam. These often appear in People Also Ask (PAA)
+  boxes on Google SERP — extremely valuable for visibility.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- ===== "HOW MUCH" COST QUESTIONS ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=home-cleaning-cost-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=deep-cleaning-price-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=kitchen-cleaning-charges-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=sofa-cleaning-cost-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=bathroom-cleaning-price-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=office-cleaning-charges-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=affordable-home-cleaning-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- ===== "BEST / TOP" QUESTIONS ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=best-home-cleaning-service-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=best-cleaning-company-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=top-home-cleaning-services-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=best-kitchen-cleaning-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=best-bathroom-cleaning-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=best-sofa-cleaning-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- ===== "NEAR ME" QUESTIONS ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=home-cleaning-near-me-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=cleaning-service-near-me-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=kitchen-cleaning-near-me-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=sofa-cleaning-near-me-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=office-cleaning-near-me-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- ===== "HOW TO / HOW OFTEN" QUESTIONS ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=how-to-book-home-cleaning-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=how-often-deep-cleaning-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=professional-cleaning-benefits-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== "SAFE / ECO" QUESTIONS ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=safe-cleaning-products-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=eco-friendly-cleaning-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=pet-safe-cleaning-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ===== BRAND QUESTIONS ===== -->
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=zion-home-cleaning-visakhapatnam</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=zion-cleaning-services-vizag</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=zion-home-cleaning-contact-number</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://zionhomecleaning.vercel.app/?q=zion-cleaning-8886012126</loc>
+    <lastmod>2025-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+</urlset>
