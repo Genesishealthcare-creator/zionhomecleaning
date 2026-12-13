@@ -2,13 +2,13 @@ User-agent: *
 Allow: /
 
 # Primary sitemap index — submit THIS to Google Search Console
-Sitemap: https://zionhomecleaning.vercel.app/sitemap-index.xml
+Sitemap: https://zionhomecleaningservices.in/sitemap-index.xml
 
 # Individual sitemaps
-Sitemap: https://zionhomecleaning.vercel.app/sitemap.xml
-Sitemap: https://zionhomecleaning.vercel.app/sitemap-services.xml
-Sitemap: https://zionhomecleaning.vercel.app/sitemap-local.xml
-Sitemap: https://zionhomecleaning.vercel.app/sitemap-faq.xml
+Sitemap: https://zionhomecleaningservices.in/sitemap.xml
+Sitemap: https://zionhomecleaningservices.in/sitemap-services.xml
+Sitemap: https://zionhomecleaningservices.in/sitemap-local.xml
+Sitemap: https://zionhomecleaningservices.in/sitemap-faq.xml
 
 # Disallow irrelevant paths
 Disallow: /dist/
