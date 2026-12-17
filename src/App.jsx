@@ -15,6 +15,7 @@ import ContactBar from './components/ContactBar';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
 import SEOContent from './components/SEOContent';
+import Videos from './components/Videos';
 
 function App() {
   return (
@@ -32,6 +33,7 @@ function App() {
         <WhyChooseUs />
         <HowItWorks />
         <Gallery />
+        <Videos />
         <Testimonials />
         <FAQ />
         <Contact />

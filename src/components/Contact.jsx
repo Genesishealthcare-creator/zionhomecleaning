@@ -79,7 +79,7 @@ export default function Contact() {
               </div>
               <div>
                 <div className="contact-card__label">Location</div>
-                <div className="contact-card__value">MVP Colony, Visakhapatnam – 530017</div>
+                <div className="contact-card__value">D.No 1-57-4, Sector I, MVP Colony,<br/>Visakhapatnam – 530017, AP</div>
               </div>
             </div>
 
@@ -89,20 +89,42 @@ export default function Contact() {
               </div>
               <div>
                 <div className="contact-card__label">Working Hours</div>
-                <div className="contact-card__value">Mon–Sat: 7AM – 7PM</div>
+                <div className="contact-card__value">Open 24 Hours · 7 Days a Week</div>
               </div>
+            </div>
+
+            {/* Google My Business buttons */}
+            <div className="contact__gmb-btns">
+              <a
+                href="https://www.google.com/maps/place/ZION+HOME+CLEANING/@17.7231,83.3184,15z"
+                target="_blank"
+                rel="noreferrer"
+                className="contact__gmb-btn contact__gmb-btn--maps"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                View on Google Maps
+              </a>
+              <a
+                href="https://www.google.com/search?q=ZION+HOME+CLEANING+Visakhapatnam"
+                target="_blank"
+                rel="noreferrer"
+                className="contact__gmb-btn contact__gmb-btn--reviews"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                Leave a Google Review ★★★★★
+              </a>
             </div>
 
             <div className="contact__map">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30459.37899695063!2d83.3184!3d17.7231!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a39431389e6973f%3A0x92d9c20395498468!2sVisakhapatnam%2C%20Andhra%20Pradesh!5e0!3m2!1sen!2sin!4v1234567890"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3800.5!2d83.3961!3d17.7483!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a395b3c0f7db3c1%3A0xa52b4c4c0d7f1e2f!2sMVP+Colony%2C+Visakhapatnam%2C+Andhra+Pradesh+530017!5e0!3m2!1sen!2sin!4v1733900000000!5m2!1sen!2sin"
                 width="100%"
-                height="200"
+                height="220"
                 style={{ border: 0, borderRadius: '12px' }}
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Zion Home Cleaning Location"
+                title="Zion Home Cleaning - MVP Colony Visakhapatnam Google Maps"
               ></iframe>
             </div>
           </div>
